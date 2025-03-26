@@ -1,6 +1,6 @@
 ##  Mastering Identity Access Management Notes!
 
-#### Introduction to IAM
+- _Introduction to IAM_
 #### Authentication Mechanism
 #### Authorization & Access Control
 #### Account Management & Identity Fedration
