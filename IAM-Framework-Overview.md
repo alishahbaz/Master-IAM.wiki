@@ -1,4 +1,4 @@
-# IAM Framework Overview
+## IAM Framework Overview
 
 ## Introduction
 Identity and Access Management (IAM) is an essential system that helps organizations manage the access rights of their employees. Understanding the structure and integration of IAM systems is key to effectively implementing and managing these solutions in any network environment.
