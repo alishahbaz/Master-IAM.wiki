@@ -1,4 +1,4 @@
-# Key Components of Identity and Access Management (IAM)
+## Key Components of Identity and Access Management (IAM)
 
 ## 1. **User Identity and Authentication**
 - Every individual has a **digital footprint**, which includes attributes and credentials in the digital space.
