@@ -51,8 +51,8 @@
 - **Features**: Separates authentication, authorization, and accounting functions, extensive logging capabilities.
 - **Usage**: Ideal for device management in networks with multiple users requiring varying access levels.
 
-###ChatGPT Summary
-# Authentication Protocols  
+
+# Authentication Protocols-ChatGPT Summary
 
 ## Overview  
 - Authentication protocols verify the identity of users or devices to ensure secure access to networks and systems.  
