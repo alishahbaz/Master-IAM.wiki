@@ -1,1 +1,13 @@
-Master-IAM wiki!
+Mastering Identity Access Management Notes!
+
+- Introduction to IAM
+- Authentication Mechanism
+- Authorization & Access Control
+- Account Management & Identity Fedration
+- IAM in Cloud ( Azure/AWS)
+- Monitoring and Reporting
+- Advance Security Protocols & Encryption in IAM
+- Automation in IAM
+- Previleged Access Management
+- Conclusion
+
