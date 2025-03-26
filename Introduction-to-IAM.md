@@ -1,6 +1,6 @@
 # Overview of IAM
 
-## Introduction to IAM in Networking
+## Introduction to IAM 
 - **Identity and Access Management (IAM)** is a crucial aspect of cybersecurity in networking.
 - Bruce Schneier’s quote, *"The user is going to pick dancing pigs over security every time"*, highlights the challenge of balancing security with user convenience.
 - Users tend to prioritize ease of access over stringent security measures.
