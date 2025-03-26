@@ -1,13 +1,13 @@
 ##  Mastering Identity Access Management Notes!
 
 - **_Introduction to IAM_**
-#### Authentication Mechanism
-#### Authorization & Access Control
-#### Account Management & Identity Fedration
-#### IAM in Cloud ( Azure/AWS)
-#### Monitoring and Reporting
-#### Advance Security Protocols & Encryption in IAM
-#### Automation in IAM
-#### Previleged Access Management
-#### Conclusion
+- **_Authentication Mechanism_**
+- **_Authorization & Access Control_**
+- **_Account Management & Identity Federation_**
+- **_IAM in Cloud ( Azure/AWS)_**
+- **_Monitoring and Reporting_**
+- **_Advance Security Protocols & Encryption in IAM_**
+- **_Automation in IAM_**
+- **_Previleged Access Management_**
+- **_Conclusion_**
 
