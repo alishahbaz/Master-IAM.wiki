@@ -2,6 +2,8 @@
 
 - [**_Introduction to IAM_**](https://github.com/alishahbaz/Master-IAM/wiki/Introduction-to-IAM)
     - [Key Components of IAM](https://github.com/alishahbaz/Master-IAM/wiki/Key-Components-of-IAM)
+    - [IAM-Framework-Overview](https://github.com/alishahbaz/Master-IAM/wiki/IAM-Framework-Overview)
+
 - **_Authentication Mechanism_**
 - **_Authorization & Access Control_**
 - **_Account Management & Identity Federation_**
