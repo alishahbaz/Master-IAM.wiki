@@ -1,7 +1,7 @@
 ##  Mastering Identity Access Management Notes!
 
 - **_Introduction to IAM_**
-    - Key Components of IAM
+    - [Key Components of IAM](https://github.com/alishahbaz/Master-IAM/wiki/Key-Components-of-IAM)
 - **_Authentication Mechanism_**
 - **_Authorization & Access Control_**
 - **_Account Management & Identity Federation_**
