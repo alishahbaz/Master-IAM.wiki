@@ -7,3 +7,6 @@
 - Creating IAM system that balances between stringent security requirements and user convenience is essential
 - As security Professional, out job is to implement a Secure System design in a way that encourage compliance and engagement
 - Accommodating user convenience as well as Technical Requirements
+
+
+-
