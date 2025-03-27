@@ -142,4 +142,80 @@
 
 ## Next Topic: Multi-Factor Authentication (MFA)  
 - Covers **concepts, importance, and types of MFA**.  
-- Essential for enhancing security against **unauthorized access**.  
+- Essential for enhancing security against **unauthorized access**.
+
+
+-----------------------
+# Authentication Protocols
+
+## Overview
+Authentication protocols are rules that verify the identity of users or devices, ensuring secure access to networks and systems. These protocols use various authentication techniques, such as:
+- Password-based authentication
+- Biometric authentication
+- Token-based authentication
+- Cryptographic authentication
+
+These protocols help protect data from unauthorized access and form the first line of defense in cybersecurity frameworks.
+
+## Authentication vs. Authorization
+### Authentication
+Authentication is the process of confirming a user's identity before granting access to a system. Common methods include:
+- **Passwords** – Most commonly used but vulnerable to attacks.
+- **Biometrics** – Fingerprints, facial recognition, and other biological markers.
+- **One-Time Passwords (OTPs)** – Temporary codes for secure access.
+
+The primary purpose of authentication is to verify that the user is who they claim to be, preventing unauthorized access that could lead to security breaches.
+
+### Authorization
+Authorization is the process of defining what an authenticated user can access. 
+- **Access Control Lists (ACLs)** – Define who can access specific resources.
+- **Role-Based Access Control (RBAC)** – Assigns permissions based on user roles.
+- **Permission Levels** – Defines read, write, or admin access levels.
+
+Authorization ensures users only access resources relevant to their role and reduces unauthorized access risks.
+
+## Common Authentication Protocols
+### NTLM (New Technology LAN Manager)
+- Windows authentication protocol that uses password hashing.
+- Sends a hashed password to the server for verification.
+- **Limitations:**
+  - Lacks strong encryption.
+  - Vulnerable to replay attacks, man-in-the-middle attacks, and brute force attacks.
+  - Organizations should migrate to more secure protocols like Kerberos or OAuth.
+
+### Kerberos
+- Highly secure authentication protocol that uses ticket-based authentication.
+- **Key Features:**
+  - **Mutual authentication** – Verifies both client and server before data exchange.
+  - **Single Sign-On (SSO)** – Users authenticate once and gain access to multiple services.
+- Preferred for security environments where strict access control is needed.
+
+### LDAP (Lightweight Directory Access Protocol)
+- Protocol for accessing and managing distributed directory services over an IP network.
+- **Key Functions:**
+  - Manages directory services with centralized user and resource information.
+  - Supports searching and filtering of directory entities.
+  - Used in enterprise environments for user account management and access control.
+- Commonly used in:
+  - Email systems
+  - Network authentication
+  - Web applications
+
+### RADIUS (Remote Authentication Dial-In User Service)
+- Centralizes network access control by combining authentication and authorization.
+- **Key Features:**
+  - Manages access to multiple network devices from a single location.
+  - Widely used in VPNs and wireless networks.
+  - Ensures only authorized users can access network resources.
+
+### TACACS+ (Terminal Access Controller Access Control System Plus)
+- Provides authentication, authorization, and accounting (AAA) for network devices.
+- **Advantages over RADIUS:**
+  - Separates authentication, authorization, and accounting for granular control.
+  - Enhanced logging capabilities for tracking user activities.
+  - More resistant to replay attacks and password sniffing.
+- Commonly used for device management in networks with multiple users requiring different access levels.
+
+## Next Topic: Multi-Factor Authentication
+- Discussing its concept, importance, and types.
+- Enhancing security against unauthorized access.
