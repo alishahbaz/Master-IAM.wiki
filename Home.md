@@ -13,11 +13,47 @@
    - [Authentication Best Practices](https://github.com/alishahbaz/Master-IAM/wiki/Authentication-Best-Practices)
 
 - **_Authorization & Access Control_**
+   - [Access Control models](https://github.com/alishahbaz/Master-IAM/wiki/Access control models)
+   - [Role-based Access Control](https://github.com/alishahbaz/Master-IAM/wiki/Role-based Access Control)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 - **_Account Management & Identity Federation_**
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 - **_IAM in Cloud ( Azure/AWS)_**
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 - **_Monitoring and Reporting_**
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 - **_Advance Security Protocols & Encryption in IAM_**
 - **_Automation in IAM_**
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 - **_Previleged Access Management_**
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 - **_Conclusion_**
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 
