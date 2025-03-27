@@ -9,6 +9,7 @@
    - [Authentication Protocols](https://github.com/alishahbaz/Master-IAM/wiki/Authentication-Protocols)
    - [Multi-Factor-Authentication](https://github.com/alishahbaz/Master-IAM/wiki/Multi-Factor-Authentication-(MFA))
    - [MFA on Linux](https://github.com/alishahbaz/Master-IAM/wiki/MFA-on-Linux)
+   - [MFA on Windows](https://github.com/alishahbaz/Master-IAM/wiki/MFA-on-Windows)
 - **_Authorization & Access Control_**
 - **_Account Management & Identity Federation_**
 - **_IAM in Cloud ( Azure/AWS)_**
