@@ -13,8 +13,8 @@
    - [Authentication Best Practices](https://github.com/alishahbaz/Master-IAM/wiki/Authentication-Best-Practices)
 
 - **_Authorization & Access Control_**
-   - [Access Control models](https://github.com/alishahbaz/Master-IAM/wiki/Access control models)
-   - [Role-based Access Control](https://github.com/alishahbaz/Master-IAM/wiki/Role-based Access Control)
+   - [Access Control models](https://github.com/alishahbaz/Master-IAM/wiki/Access-control-models)
+   - [Role-based Access Control](https://github.com/alishahbaz/Master-IAM/wiki/Role-based-Access-Control)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
