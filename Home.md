@@ -24,7 +24,7 @@
    - [Account lifecycle management overview](https://github.com/alishahbaz/Master-IAM/wiki/Account-lifecycle-management-overview)
    - [Identity Federation](https://github.com/alishahbaz/Master-IAM/wiki/Identity-Federation)
    - [Identity-Federation-Active-Directory](https://github.com/alishahbaz/Master-IAM/wiki/Identity-Federation-Active-Directory)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [Configuring Azure AD for SSO with SaaS applications](https://github.com/alishahbaz/Master-IAM/wiki/Configuring-Azure-AD-for-SSO-with-SaaS-applications)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 - **_IAM in Cloud ( Azure/AWS)_**
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
