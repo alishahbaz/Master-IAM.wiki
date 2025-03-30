@@ -22,7 +22,7 @@
    - [Advanced Access Control](https://github.com/alishahbaz/Master-IAM/wiki/Advanced-Access-Control)
 - **_Account Management & Identity Federation_**
    - [Account lifecycle management overview](https://github.com/alishahbaz/Master-IAM/wiki/Account-lifecycle-management-overview)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [Identity Federation](https://github.com/alishahbaz/Master-IAM/wiki/Identity-Federation)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
