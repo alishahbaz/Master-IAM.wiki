@@ -25,7 +25,7 @@
    - [Identity Federation](https://github.com/alishahbaz/Master-IAM/wiki/Identity-Federation)
    - [Identity-Federation-Active-Directory](https://github.com/alishahbaz/Master-IAM/wiki/Identity-Federation-Active-Directory)
    - [Configuring Azure AD for SSO with SaaS applications](https://github.com/alishahbaz/Master-IAM/wiki/Configuring-Azure-AD-for-SSO-with-SaaS-applications)
-   - [Google Cloud Identity-Aware Proxy for Application Access](https://github.com/alishahbaz/Master-IAM/wiki/Google-Cloud-Identity-Aware Proxy-for-Application-Access)
+   - [Google Cloud Identity-Aware Proxy for Application Access](https://github.com/alishahbaz/Master-IAM/wiki/Google-Cloud-Identity-Aware-Proxy-for-Application-Access)
 - **_IAM in Cloud ( Azure/AWS)_**
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
