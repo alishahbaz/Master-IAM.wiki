@@ -17,7 +17,7 @@
    - [Role-based Access Control](https://github.com/alishahbaz/Master-IAM/wiki/Role-based-Access-Control)
    - [Implementing RBAC-in-a-windows-environment](https://github.com/alishahbaz/Master-IAM/wiki/implementing-rbac-in-a-windows-server-environment)
    - [Configuring RBAC on a Linux server](https://github.com/alishahbaz/Master-IAM/wiki/Configuring-RBAC-on-a-Linux-server)
-   - [Setting up ACL on Linux for file-level security](https://github.com/alishahbaz/Master-IAM/wiki/Setting-ACL-on-Linux-for-file-level security)
+   - [Setting up ACL on Linux for file-level security](https://github.com/alishahbaz/Master-IAM/wiki/Setting up ACL on Linux for file-level security)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 - **_Account Management & Identity Federation_**
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
