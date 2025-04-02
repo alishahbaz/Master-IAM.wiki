@@ -41,9 +41,13 @@
    - [IAM audit trails Setup](https://github.com/alishahbaz/Master-IAM/wiki/IAM-Audit-Trails-Setup)
    - [Setting up logging in Azure AD](https://github.com/alishahbaz/Master-IAM/wiki/Azure-AD-logging-setup)
    - [Compliance checks and reporting in GCP](https://github.com/alishahbaz/Master-IAM/wiki/Compliance-reporting-GCP)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+ 
 
 - **_Advance Security Protocols & Encryption in IAM_**
+
+  - [Security Protocols in IAM](https://github.com/alishahbaz/Master-IAM/wiki/IAM-Security-Protocols)
+  - [Implementing encryption in IAM](https://github.com/alishahbaz/Master-IAM/wiki/Implementing-encryption-in-IAM)
+  - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 
 - **_Automation in IAM_**
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
