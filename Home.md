@@ -39,8 +39,8 @@
 - **_Monitoring and Reporting_**
    - [IAM monitoring tools and techniques](https://github.com/alishahbaz/Master-IAM/wiki/IAM-monitoring-tools-and-techniques)
    - [IAM audit trails Setup](https://github.com/alishahbaz/Master-IAM/wiki/IAM-Audit-Trails-Setup)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [Setting up logging in Azure AD](https://github.com/alishahbaz/Master-IAM/wiki/Azure-AD-logging-setup)
+   - [Compliance checks and reporting in GCP](https://github.com/alishahbaz/Master-IAM/wiki/Compliance-reporting-GCP)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 
 - **_Advance Security Protocols & Encryption in IAM_**
