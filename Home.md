@@ -54,7 +54,7 @@
   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 
 - **_Automation in IAM_**
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [IAM integration with networking devices](https://github.com/alishahbaz/Master-IAM/wiki/IAM-integration-with-networking-devices)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
