@@ -57,7 +57,7 @@
    - [IAM integration with networking devices](https://github.com/alishahbaz/Master-IAM/wiki/IAM-integration-with-networking-devices)
    - [IAM for Secure Remote Access](https://github.com/alishahbaz/Master-IAM/wiki/IAM-for-Secure-Remote-Access)
    - [IAM policy implementation in network devices](https://github.com/alishahbaz/Master-IAM/wiki/IAM-policy-implementation-in-network-devices)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [Managing Network Device Credentials](https://github.com/alishahbaz/Master-IAM/wiki/Managing-Network-Device-Credentials)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 - **_Previleged Access Management_**
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
