@@ -78,3 +78,5 @@
   - Enables SSO by securely communicating user credentials across systems.
 
 By implementing these IAM components, organizations can secure their network infrastructure, ensure compliance, and protect sensitive digital assets effectively.
+
+ - [IAM-Framework-Overview](https://github.com/alishahbaz/Master-IAM/wiki/IAM-Framework-Overview)
