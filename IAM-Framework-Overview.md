@@ -65,3 +65,7 @@ In the next section, we will explore IAM configuration techniques on Windows and
 - Implementing foundational security measures.
 - Understanding IAM configuration nuances across different operating systems.
 - Highlighting tailored IAM setups to ensure robust security within networks.
+
+### Next Steps in IAM Learning
+### Upcoming Topics
+ - [IAM Configuration Techniques](https://github.com/alishahbaz/Master-IAM/wiki/IAM-ConfigsTechniques)
