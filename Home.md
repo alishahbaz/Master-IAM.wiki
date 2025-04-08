@@ -63,7 +63,13 @@
 
 
 - **_Automation in IAM_**
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [Introduction to IAM automation](https://github.com/alishahbaz/Master-IAM/wiki/Introduction-to-IAM-automation)
+   - [Tools and scripts for IAM automation](https://github.com/alishahbaz/Master-IAM/wiki/Tools-and-scripts-for-IAM-automation)
+   - [Automating user accounts using PowerShell in Windows AD](https://github.com/alishahbaz/Master-IAM/wiki/Automating-user-accounts-using-PowerShell-in-Windows-AD)
+   - [Python scripts for automated IAM tasks in Linux](https://github.com/alishahbaz/Master-IAM/wiki/Python-scripts-for-automated-IAM-tasks-in-Linux)
+   - [Automated IAM report generation using PowerShell and Python](https://github.com/alishahbaz/Master-IAM/wiki/Automated-IAM-report-generation-using-PowerShell-and-Python)
+   - [Best practices in IAM automation](https://github.com/alishahbaz/Master-IAM/wiki/Best-practices-in-IAM-automation)
+
 
 
 - **_Previleged Access Management_**
