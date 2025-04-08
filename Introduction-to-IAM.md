@@ -41,9 +41,8 @@
   - Growing importance in **cloud computing** environments.
 
 ## Next Steps in IAM Learning
-### Upcoming Topics 
+### Upcoming Topics [Key Components of IAM](https://github.com/alishahbaz/Master-IAM/wiki/Key-Components-of-IAM)
 - **Authentication Components**: Authentication, Authorization, and Auditing.
 - **Role of IAM** in protecting network resources and data.
 - **Advanced IAM Concepts** and implementations.
-[Key Components of IAM](https://github.com/alishahbaz/Master-IAM/wiki/Key-Components-of-IAM)
-
+- [Key Components of IAM](https://github.com/alishahbaz/Master-IAM/wiki/Key-Components-of-IAM)
