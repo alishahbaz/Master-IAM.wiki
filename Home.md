@@ -56,7 +56,7 @@
 - **_Automation in IAM_**
    - [IAM integration with networking devices](https://github.com/alishahbaz/Master-IAM/wiki/IAM-integration-with-networking-devices)
    - [IAM for Secure Remote Access](https://github.com/alishahbaz/Master-IAM/wiki/IAM-for-Secure-Remote-Access)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [IAM policy implementation in network devices](https://github.com/alishahbaz/Master-IAM/wiki/IAM-policy-implementation-in-network-devices)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
    - [](https://github.com/alishahbaz/Master-IAM/wiki/)
 - **_Previleged Access Management_**
