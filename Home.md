@@ -73,15 +73,11 @@
 
 
 - **_Previleged Access Management_**
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [Overview of PAM](https://github.com/alishahbaz/Master-IAM/wiki/Overview-of-PAM)
+   - [Key concepts in privileged access management](https://github.com/alishahbaz/Master-IAM/wiki/Key-concepts-in-privileged-access-management)
+   - [Configuring PAM in cloud environments](https://github.com/alishahbaz/Master-IAM/wiki/Configuring-PAM-in-cloud-environments)
+   - [Setting up PAM in Microsoft 365 and Azure](https://github.com/alishahbaz/Master-IAM/wiki/Setting-up-PAM-in-Microsoft-365-and-Azure)
+   - [Future directions in PAM](https://github.com/alishahbaz/Master-IAM/wiki/Future-directions-in-PAM)
 - **_Conclusion_**
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
-   - [](https://github.com/alishahbaz/Master-IAM/wiki/)
+   - [Continuing your IAM journey](https://github.com/alishahbaz/Master-IAM/wiki/Continuing-your-IAM-journey)
 
