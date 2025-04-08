@@ -79,4 +79,6 @@
 
 By implementing these IAM components, organizations can secure their network infrastructure, ensure compliance, and protect sensitive digital assets effectively.
 
+### Next Steps in IAM Learning
+### Upcoming Topics
  - [IAM-Framework-Overview](https://github.com/alishahbaz/Master-IAM/wiki/IAM-Framework-Overview)
